@@ -1,0 +1,6 @@
+# Syllabus and Policies
+Cloud Computing is still a new and fast-growing field, which can  be greatly influenced by individual research. As part of the overarching study of the field, the course will present and familiarize you with the range of open problems, from which they can choose the ones to tackle in your own research. Some of the development is taking place in the open source communities, and you will be familiarized with this work and be prepared to contribute to it.
+
+For those of you who plan to work in the industry, the course will provide the present snapshot of the field and its essential technical and business background. At the moment, every IT organization needs to make decisions on what to outsource to cloud and what to keep in the enterprise. In addition, cloud service providers (whose number and make-up will grow as telecommunications companies are planning to enter the field) need new professionals to grow their business.
+
+This course provides the background relevant to working on either side of cloud computing industry.
